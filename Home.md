@@ -31,9 +31,11 @@
 
 **4. Prioritization**
 
-**5. Diagrams**
+**5. Update**
 
-**6. Test Cases**
+**6. Diagrams**
+
+**7. Test Cases**
 
 -----------------------------------------------------------------------
 
@@ -59,7 +61,7 @@ It should be noted that there is no actual real life transactions/betting of mon
 ## **1.3 Overview**
 
 Poker-Friends will be comprised of several technologies in a full stack setting. 
-Those technologies being React Native and Firebase (along with its subsidiaries.
+Those technologies being React Native and Firebase (along with its subsidiaries).
 Using these technologies, we will fully create our game, with all features listed in the Scope section (1.2).
 We go into further details in the next section - Description.
 
@@ -81,11 +83,11 @@ This is the basic layout of how users on PF will interact with the database (for
 The client is the mobile app game we created. This will be responsible for allowing users to
 access features - playing Poker - on the app which will only be available after they have logged in.
 The ability to access these features is done by a user interface which is implemented using
-React Native (Javascript library). This will help our app development process become faster and easier, while creating an visually appealing app for users.
+React Native (Javascript library). This will help our app development process become faster and easier, while creating an visually appealing app for users. All data processing and handling is done by the client, including the games the user may play.
 
 ## **2.1.2 The Server**
 
-Firebase's suite of tools including Authentication, Realtime Database, Firestore, Storage act as the back bone for the client-side. The mobile application sends user credentials to Firebase Authentication for verification. Afterwards, the user can access the Realtime Database of Firebase to check their data such as friends, statistics, and as well as creating and joining games. All the game data is stored on Realtime Database that the player of the game can access and manipulate. The user stores their avatar on Firebase Storage, and can be fetched by other players.
+Firebase's suite of tools including Authentication, Realtime Database, Firestore, Storage act as the back bone for the client-side. The mobile application sends user credentials to Firebase Authentication for verification. Afterwards, the user can access the Realtime Database of Firebase to check their data such as friends, statistics, and as well as creating and joining games. All the game data is stored on Realtime Database that the player of the game can access and manipulate it. The user stores their avatar on Firebase Storage, and can be fetched by other players.
 
 ## **2.1.3 The Database**
 
@@ -104,15 +106,29 @@ Firebase Firestore is used for chat, admins and developers can reference any cha
 ![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Game%20Data%20Subarray.png)
 ![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Games.png)
 
+### **Example User Account Registration and Login:**
 
-### **Example User Register:**
+![](https://github.com/HarpreetGh/Poker-Friends/blob/4418fd0261c3229c93cc2254336e63abcecc21e7/GitHub%20Images/PF%20Sign%20Page.png)
 
-![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Sign%20In.png)
+### **Example Homepage with Notification:**
 
+![](https://github.com/HarpreetGh/Poker-Friends/blob/4418fd0261c3229c93cc2254336e63abcecc21e7/GitHub%20Images/PF%20Notification%20Views.png)
 
-### **Example User Login:**
+### **Example Account Settings:**
 
-![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Login.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/4418fd0261c3229c93cc2254336e63abcecc21e7/GitHub%20Images/PF%20Account%20Changes.png)
+
+### **Example Leaderboard and Account Statistics:**
+
+![](https://github.com/HarpreetGh/Poker-Friends/blob/4418fd0261c3229c93cc2254336e63abcecc21e7/GitHub%20Images/PF%20Stats.png)
+
+### **Example Friends:**
+
+![](https://github.com/HarpreetGh/Poker-Friends/blob/4418fd0261c3229c93cc2254336e63abcecc21e7/GitHub%20Images/PF%20Friends.png)
+
+### **Example Create and Join Game:**
+
+![](https://github.com/HarpreetGh/Poker-Friends/blob/4418fd0261c3229c93cc2254336e63abcecc21e7/GitHub%20Images/PF%20CreateJoin%20Game.png)
 
 ### **Example Game Screen:**
 
@@ -125,7 +141,7 @@ Firebase Firestore is used for chat, admins and developers can reference any cha
 ## **2.2 Users**
 
 The PF app will have users. The users have functionality 
-that is provided through the client/app.Some examples include creating an account,
+that is provided through the client/app. Some examples include creating an account,
 logging in, creating a game, joining a game, chatting in the game, playing the game, viewing account statistics, and changing/editing account information such as the username and password along with resetting the password.
 
 # **3. Requirements**
@@ -223,6 +239,15 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Rationale: For the user to be able to change their avatar.
 * Dependency: UIR8
 
+### ID: UIR19 Notifications
+* Description: A small pop up menu that give users alerts of new friend requests, daily login bonuses, as well as balance changes after a game.
+* Rationale: For the user to be able stay up to date with updates to their account.
+
+### ID: UIR20 Poker Game Timer
+* Description: A timer is displayed to show how long a player has to make a move, and whose turn it is.
+* Rationale: This inform users of whose turn it is, and how long they have to make a move
+* Dependency: UIR15
+
 ## 3.2 Functional Requirements
 
 ### ID: FR1 Launch and Run Poker-Friends App
@@ -260,8 +285,8 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Rationale: For the user to see their account history.
 * Dependency: FR6
 
-### ID: FR8 Access Friends List
-* Description: The user can do functions regarding friends: adding them via email, viewing who is on their friends list, and see friend requests.
+### ID: FR8 Access and Manipulate Friends List
+* Description: The user can do functions regarding friends: adding them via email, viewing who is on their friends list, and see friend requests, removing friends, and joining private games of their friends.
 * Rationale: For the user to link up with their friends on the app and potential new friends.
 * Dependency: FR6
 
@@ -301,7 +326,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: FR6 FR14
 
 ### ID: FR16 Play Poker
-* Description: The user can play Poker with Texas Hold Em rules with other players. They have the option to raise, check/call, or fold based on their hand and the board moving through phases or turns of the game such as the flop, turn, and river. They can also chat and leave the game either going back to the home screen or completely leaving the game. A minimum of two players are required to start a game of Poker with a max of up to 4 players.
+* Description: The user can play Poker with Texas Hold Em rules with other players. They have the option to raise, check/call, or fold based on their hand and the board moving through phases or turns of the game such as the flop, turn, and river. The game also must properly evaluate which player is the winner. They can also chat and leave the game either going back to the home screen or completely leaving the game. A minimum of two players are required to start a game of Poker with a max of up to 4 players.
 * Rationale: For the user to be able to play Poker.
 * Dependency: FR14 FR15
 
@@ -319,6 +344,16 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Description: The user can change their avatar or profile picture by uploading their own image from their device file system.
 * Rationale: For the user to be able to change their avatar.
 * Dependency: FR9
+
+### ID: FR19 Notification Center
+* Description: The user can see the number of notifications they have, and if they have any new notifications. User can also remove individual notification or leave them be for future reference. Use can also decide to remove all notification in a single press. 
+* Rationale: For the user to be up to date with their accounts, and reference past events.
+* Dependency: FR6
+
+### ID: FR20 Poker Game Time Out
+* Description: Players that do not make a move within 45 seconds automatically fold, to allow other players to continue playing.
+* Rationale: For players not having to wait excessive amounts of time, and avoid stalling games when a player leaves their device.
+* Dependency: FR16
 
 ## 3.3 Non-Functional Requirements
 
@@ -338,14 +373,14 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 # 4. Prioritization
 -------------------
 The order of priority for Poker-Friends starts with establishing a functional landing page and several other screens, this 
-means having a properly layed out design for the app. Screens included are: login, register, landing, account settings, friends, rules, and the game itself. Alongside the development of the app screens is the database. The database will be designed to hold both users and games information and displayed or sent to the client/front-end portion of Poker-Friends.
+means having a properly laid out design for the app. Screens included are: login, register, landing, account settings, friends, rules, and the game itself. Alongside the development of the app screens is the database. The database will be designed to hold both users and games information and displayed or sent to the client/front-end portion of Poker-Friends.
 
 The next item in the list of priorities for PF will be the game itself (including visuals and logic). This includes all the functionality of playing Poker Texas Hold 'Em: blinds, betting, raising, calling, folding, leaving and joining the game, etc. Additionality, the ability to have more than one player in the game and the chatting feature are to be done too.
 
-The final feature for Poker-Friends will be UI/UX polishing and minor tweaks to some of the functionality
-of the app.
+# 5. Update
+New October updates bring new features, and fixes that were not originally able to be fit into our time table. New features are FR19 Notifications, FR20 Poker Game Time Out, and correctly determining the winner or winners of a poker a game and splitting the pot if necessary. Significant UI updates to many aspects of the app allow the app to work on iOS flawlessly, as well as finish incomplete URI such as UIR7 Friends List, UIR14 Join Game, and new URI20 Poker Game Timer.    
 
-# 5. Diagrams
+# 6. Diagrams
 -------------------
 ### Use Case Diagram
 ![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Use%20Case%20Diagram%20FIX.png)
@@ -356,7 +391,7 @@ of the app.
 ### Wireframes
 ![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Wire%20Frames.png)
 
-# 6. Test Cases
+# 7. Test Cases
 -------------------
 ### **Example Snippets of Test Cases** 
 ![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/GitHub%20Images/Test%20Cases%201.png)
