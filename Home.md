@@ -383,13 +383,16 @@ New October updates bring new features, and fixes that were not originally able 
 # 6. Diagrams
 -------------------
 ### Use Case Diagram
-![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Use%20Case%20Diagram%20FIX.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Class%20Diagram.png)
+
+### Sequence Diagram: Using App 
+![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Sequence%20Diagram.png)
 
 ### Sequence Diagram: Playing Poker 
-![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Play%20Sequence%20Diagram.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Game%20Sequence%20Diagram.png)
 
 ### Wireframes
-![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Wire%20Frames.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Wireframe.png)
 
 # 7. Test Cases
 -------------------
