@@ -383,7 +383,7 @@ New October updates bring new features, and fixes that were not originally able 
 # 6. Diagrams
 -------------------
 ### Use Case Diagram
-![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Class%20Diagram.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/019091f4e940cd6776d3785e43db8e3a58734ec1/Poker-Friends%20Use%20Case%20Diagram.png)
 
 ### Sequence Diagram: Using App 
 ![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Sequence%20Diagram.png)
