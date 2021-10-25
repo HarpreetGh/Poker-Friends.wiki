@@ -389,7 +389,7 @@ New October updates bring new features, and fixes that were not originally able 
 ![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Sequence%20Diagram.png)
 
 ### Sequence Diagram: Playing Poker 
-![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Game%20Sequence%20Diagram.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/045ee640335b07747607e69e2a01897a322fb00f/Poker-Friends%20Game%20Sequence%20Diagram.png)
 
 ### Wireframes
 ![](https://github.com/HarpreetGh/Poker-Friends/blob/70dbb292a02cf2c4d2ad6ca3b2309a07d8e1a6c4/Poker-Friends%20Wireframe.png)
