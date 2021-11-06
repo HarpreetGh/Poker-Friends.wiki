@@ -351,7 +351,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: FR6
 
 ### ID: FR20 Poker Game Time Out
-* Description: Players that do not make a move within 45 seconds automatically fold, to allow other players to continue playing.
+* Description: Players that do not make a move within 45 seconds automatically fold, to allow other players to continue playing. If the player continues to not make a move within 45 seconds a prompt appears to ask if user is still there, and removes them from the game. 
 * Rationale: For players not having to wait excessive amounts of time, and avoid stalling games when a player leaves their device.
 * Dependency: FR16
 
