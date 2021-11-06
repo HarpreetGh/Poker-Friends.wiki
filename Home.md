@@ -132,11 +132,11 @@ Firebase Firestore is used for chat, admins and developers can reference any cha
 
 ### **Example Game Screen:**
 
-![](https://github.com/CSCI-152/Poker-Friends/blob/01caac12442f282666450897c57695cc505891f0/GitHub%20Images/Game%20Screen.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/cae43d95d04083e8466f32fa4e46f77651ad33a5/GitHub%20Images/PF%20Game.png)
 
 ### **Example Game Chat Room:**
 
-![](https://github.com/CSCI-152/Poker-Friends/blob/01caac12442f282666450897c57695cc505891f0/GitHub%20Images/Game%20Chat.png)
+![](https://github.com/HarpreetGh/Poker-Friends/blob/cae43d95d04083e8466f32fa4e46f77651ad33a5/GitHub%20Images/PF%20Chat.png)
 
 ## **2.2 Users**
 
